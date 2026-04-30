@@ -68,6 +68,7 @@ If you use OpenCore:
 <img width="868" height="390" alt="Captura de pantalla 2026-04-30 a las 14 30 22" src="https://github.com/user-attachments/assets/69aeb9be-f0e1-47cf-b3fe-165f580394ed" />
 
 
+
 ⚠️ A detail many people miss:
 If you DON'T use this SSDT on your H81: 👉 you might think everything works… but you'll experience:
 
