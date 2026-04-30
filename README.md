@@ -1,0 +1,2 @@
+# SSDT-EHCx_OFF.aml
+SSDT-EHCx_OFF
