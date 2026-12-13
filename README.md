@@ -2,6 +2,8 @@
 
 This example explores disabling the legacy **EHC1** and **EHC2** USB controllers on an H81H system. The key question is which controller actually handles each physical port.
 
+Example table — [SSDT-EHCx_OFF.aml.zip (v1.0)](https://github.com/kaoskinkae/SSDT-EHCx_OFF.aml/releases/tag/v1.0). Check your own controller paths before loading it.
+
 ## Establish a baseline
 
 1. Keep a working USB boot option and a copy of the original EFI.
