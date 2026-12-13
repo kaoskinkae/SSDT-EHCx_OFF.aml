@@ -25,3 +25,5 @@ Only after checking routing, place `SSDT-EHCx_OFF.aml` in `EFI/OC/ACPI/` on a te
 Repeat the same tests after rebooting. Include keyboard, mouse, internal USB devices and wake from sleep. If a port stops working, return to the original EFI. Disabling EHCI alone cannot guarantee XHCI routing or replace a board-specific USB map.
 
 [Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#ssdt-ehcx_offaml) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
